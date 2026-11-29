@@ -1,0 +1,234 @@
+<div align="center">
+
+# 🌍 COUNTRYZ
+### A Global Economic Strategy & Management Simulator
+
+**Build. Acquire. Manage. Expand.**
+
+[![Status](https://img.shields.io/badge/Status-Archived_/_Pre--Production-yellow)](#)
+[![Tech Stack](https://img.shields.io/badge/Tech_Stack-React_|_TypeScript_|_PostgreSQL-blue)](#)
+[![AION Studios](https://img.shields.io/badge/Studio-AION_Studios-purple)](#)
+
+> *"A world shaped by decisions. Every city has potential. Every asset has a cost. Every financial decision has immediate and lasting consequences."*
+
+</div>
+
+---
+
+## 📖 Overview
+
+**Countryz** is a hyper-realistic macroeconomic simulation engine and strategy game. Unlike standard tycoon games, Countryz enforces strict financial physics: no arbitrary wealth generation, dynamic CPI inflation, localized wage pressures, and a fully functional secondary equity market (CSX). 
+
+The platform synthesizes five distinct simulation domains into a single unified relational state architecture: **Territorial Strategy, City Builder, Business Simulator, Financial Simulator, and Data Analytics.**
+
+### 🖼️ Visual Showcase
+*(Note: I am currently uploading the UI mockups. See the placeholders below.)*
+
+#### The Hero Screen & Primary Navigation
+![Countryz Hero Screen](./assets/hero_screen.png)
+> **Description:** The main menu featuring a stylized coastal megacity skyline, deep navy UI, and electric blue action pills.
+
+#### Global Strategy Map
+![Countryz Strategy Map](./assets/strategy_map.png)
+> **Description:** The interactive vector globe displaying geopolitical nodes, territory ownership, and the contextual country panel.
+
+#### City Management Dashboard (Tokyo)
+![Countryz City Dashboard](./assets/city_dashboard.png)
+> **Description:** The detailed city overview showing infrastructure progress bars, population metrics, and available municipal upgrades.
+
+#### Corporate Hierarchy & Analytics
+![Countryz Analytics](./assets/analytics_dashboard.png)
+> **Description:** The holding company dashboard displaying executive staff cards, net worth trajectories, and asset breakdown donut charts.
+
+---
+
+## 🧠 Core Philosophy
+
+> **Wealth is not simply accumulated. It is built, managed, allocated, and sustained.**
+
+The simulation engine actively penalizes naive territorial acquisition while systematically rewarding operational efficiency and capital discipline. It tracks and financially rewards eight core behaviors: Sustainable Growth, Productive Asset Allocation, Operational Efficiency, Financial Stability, Intelligent Negotiation, Workforce Development, Strategic Diversification, and Long-Term Planning.
+
+---
+
+## 🏗️ Technical Architecture & Optimization
+
+To prevent the simulation from becoming a "potato game" (memory bloat, UI freezing, and infinite wealth exploits), the architecture enforces four strict optimization phases:
+
+*   **Phase 1: Aggregation.** Individual citizen agents are eliminated. Population is modeled via 6 statistical cohorts (Reduces calculations from O(N × 10^6) to O(6) per city).
+*   **Phase 2: Lazy Loading.** Off-screen cities use "Delta Math" (simplified algebraic formulas) until the player views them.
+*   **Phase 3: Asynchronous Chunking.** The 16-Stage Tick executes across background Web Worker threads to maintain 60 FPS on the UI.
+*   **Phase 4: Progressive Disclosure.** Complex charts are downsampled using the LTTB algorithm (capping SVG points at 100).
+
+**Tech Stack:**
+*   **Frontend:** React, TypeScript, Tailwind CSS, Zustand, MapLibre GL JS, Recharts.
+*   **Backend / Database:** Supabase, PostgreSQL, Row-Level Security.
+
+---
+
+<details>
+<summary><h2>📚 Click to expand the FULL Master Game Design Document</h2></summary>
+
+# COUNTRYZ — Master Design Document
+**Master Specification and Technical Architecture — Version 2.0**
+
+## PART I: COMPLETE GAME DESIGN & ECONOMIC SIMULATION BLUEPRINT
+
+### 1. Master Identity, Core Philosophy, and Governing Principles
+Countryz is a global economic strategy and management simulator built upon an interconnected, rule-based macroeconomic simulation engine. The platform synthesizes five distinct simulation domains into a single unified relational state architecture.
+
+#### 1.1. Fivefold Domain Definition
+*   **Territorial Strategy:** Establishes geographical spatial scale (World → Region → Country → City).
+*   **City Builder:** Simulates municipal infrastructure networks, public service delivery, and capacity ceilings.
+*   **Business Simulator:** Governs corporate incorporation, subsidiary holding structures, HR, and supply chain.
+*   **Financial Simulator:** Manages double-entry accounting, credit scoring, amortized debt, and secondary equity markets.
+*   **Data Analytics Platform:** Executes descriptive, diagnostic, predictive, and prescriptive BI telemetry.
+
+#### 1.2. Underlying Economic Philosophy
+The foundational axiom governing all internal mechanics within Countryz is: *Wealth is not simply accumulated. It is built, managed, allocated, and sustained.*
+
+The engine explicitly tracks and financially rewards eight core economic behaviors:
+1. Sustainable Growth
+2. Productive Asset Allocation
+3. Operational Efficiency
+4. Financial Stability
+5. Intelligent Negotiation
+6. Workforce Development
+7. Strategic Diversification
+8. Long-Term Planning
+
+#### 1.3. Six Governing Design Principles
+1. **Interconnected Mechanics:** No subsystem operates in isolation.
+2. **Economic Consistency:** Money must possess explicit legal lineage.
+3. **Strategic Diversity:** No single dominant strategy emerges.
+4. **Accessible Presentation:** Complex math exposed through intuitive UI.
+5. **Meaningful Consequences:** Irreversible trade-offs for every decision.
+6. **Measurable Progression:** Actions alter quantifiable organizational telemetry.
+
+### 2. Macro Architecture: The 15 Interconnected Core Systems
+*   **SYS-01:** World & Geography
+*   **SYS-02:** Cities & Citizens
+*   **SYS-03:** Ownership & Negotiation
+*   **SYS-04:** Infrastructure
+*   **SYS-05:** Properties & Assets
+*   **SYS-06:** Companies & Subsidiaries
+*   **SYS-07:** Employees & Companions
+*   **SYS-08:** Banking & Credit
+*   **SYS-09:** Stocks & Markets
+*   **SYS-10:** Currency & Inflation
+*   **SYS-11:** Contracts & Partnerships
+*   **SYS-12:** Economic Events
+*   **SYS-13:** Analytics & Forecasting
+*   **SYS-14:** Progression & Reputation
+*   **SYS-15:** Competition & AI
+
+### 3. World and Geographical System Architecture
+**Hierarchy:** World → Regions → Countries → Cities.
+**Country Parameters:** GDP Index, Productivity Index, Population, Inflation Rate, Interest Rate, Stability Index, Education Index, Infrastructure Index, Technology Index, Trade Connectivity, Tax Framework, Currency Symbol.
+
+### 4. Urban Microeconomics, Infrastructure, and Citizen Mechanics
+**Seven-Layer City Economic Hierarchy:**
+1. Municipal Finance
+2. Businesses & Properties
+3. Infrastructure
+4. Public Services
+5. Consumer Demand
+6. Labour Market
+7. Demographics (Students, General Workforce, Skilled Workforce, Business Owners, Retirees, Visitors).
+
+**Ten Infrastructure Networks:** Electricity, Water, Transport, Healthcare, Education, Telecommunications, Waste Management, Public Safety, Logistics, Digital Infrastructure.
+
+### 5. Asset Ownership Models, Valuation, and Deal Negotiation
+**Five Legal Ownership Structures:** Full Ownership, Partial Equity, Operating Concession, Management Contract, Revenue-Sharing.
+**Triple-Valuation Engine:** Book Value (Historical Cost), Market Value (DCF / Cap Rates), Strategic Value (Synergy Multiplier).
+
+### 6. Real Estate, Industry Operations, and Supply Chain
+**Property Classes:** Residential, Commercial, Industrial, Hospitality, Office, Logistics, Specialised.
+**Supply Chain:** Raw Material Extraction → Industrial Manufacturing → Logistics Distribution → Commercial Retail → End Consumer.
+
+### 7. Corporate Hierarchy and Subsidiary Holding Management
+Parent Company (Countryz Holdings) overseeing 6 operating groups. 
+**Administrative Friction Overhead:** `FrictionCost = μ × (Total Subsidiaries)^{1.4} + ν × (Total Workforce)^{1.2}`.
+
+### 8. Human Resources & Companions
+**Staff Roles:** Financial Analyst (reduces forecast variance), Infrastructure Engineer (lowers project delay), HR Manager (suppresses turnover), Operations Director (boosts throughput).
+**Companions vs Employees:** Companions are persistent strategic advisers with Trust Scores; Employees are the operational labor pool.
+
+### 9. Banking, Credit Architecture, and Solvency
+**Amortization Mathematics:** `A = P × [ r(1+r)^n ] / [ (1+r)^n - 1 ]`
+**Dynamic Credit Rating Engine:** Weighs Repayment Record (30%), Debt Burden (25%), Cash Flow Cover (20%), Liquidity (10%), Asset Quality (10%), History (5%). Tiers range from AAA to D.
+
+### 10. Financial Securities & Equities Market
+**CSX Tickers:** C-Tec, GlobalBuild, AeroWorld, TerraEnergy, CityCore, Finova, AquaGrid, AgroNova.
+**Equity Pricing Formula:** `P_t = P_{t-1} × ( 1 + ( α(ΔE_t / E_{t-1}) + βG_t - γ(D_t / Equity_t) + δS_t + εM_t ) )`
+**Margin Call Protocol:** Enforces 30% minimum maintenance margin ratio. Forced liquidation if breached.
+
+### 11. Macroeconomics, Inflation, and Dynamic Pricing
+**Consumer Price Index (CPI):** Weighted basket of Housing, Food, Transport, Utilities, Services.
+**Typology of Inflation:** Demand-Pull, Cost-Push, Monetary, Imported, Wage-Driven, Supply Shock.
+**Dynamic Pricing Engine:** `P_{t+1} = P_t (1 + ΔP_t)` where `ΔP_t = αD_t + βC_t + γG_t + δM_t`.
+
+### 12. Contractual Engine & Joint Ventures
+Isolated corporate bank accounts (JV Entities) where equity is registered (e.g., 60/40) and profit distributions clear automatically per tick based on equity share.
+
+### 13. The Monthly Simulation Engine (Phase B Tick)
+Strict 16-Stage Calculation Sequence:
+1. Action Confirmation
+2. Construction Processing
+3. Demographic Updates
+4. Demand & Production
+5. Revenue Calculation
+6. Municipal Settlements
+7. Operating Costs Payment
+8. Payroll Settlement
+9. Debt Amortization
+10. Tax & Contract Processing
+11. Ledger Reconciliation
+12. Asset Valuation Update
+13. FX & Inflation Processing
+14. Stock Repricing Engine
+15. Event Resolution
+16. Report Generation
+
+### 14. Business Intelligence & Scenario Modeling
+**Four-Tiered Analytical Model:** Descriptive (What happened?), Diagnostic (Why?), Predictive (What will happen?), Prescriptive (What action to take?).
+**"What-If" Scenario Laboratory:** Simulates 12 future ticks across Baseline, Optimistic, and Pessimistic scenarios before committing capital.
+
+### 15. Progression, Modes, and Objectives
+**Six Corporate Progression Stages:** Beginner → Operator → Entrepreneur → Executive → Investor → Global Operator.
+**Four Gameplay Modes:** Career Mode, Sandbox Mode, Challenge Mode, Asynchronous Competitive Mode.
+
+### 16. Artificial Intelligence Agents
+AI competitors are built on deterministic Finite State Machines (FSM) rather than un-grounded LLMs.
+**Seven Behavioral Profiles:** Conservative, Expansionist, Industrialist, Financial, Developer, Diversifier, Opportunist.
+
+### 17. User Interface Architecture
+**Color Palette:** Navy Blue (#0B132B), Electric Blue (#10B981 / #3B82F6), Emerald Green (#10B981), Warm Amber (#F59E0B), Crimson Red (#EF4444).
+**Typography:** Inter / Sans-Serif (High-legibility tabular figures).
+
+### 18. Database Schema (27 Entities)
+Players, game_saves, countries, cities, city_snapshots, city_infrastructure, city_projects, population_groups, properties, property_ownership, companies, subsidiaries, employees, employment_contracts, companions, bank_accounts, loans, contracts, transactions, ledger_entries, stocks, shareholdings, stock_orders, market_snapshots, economic_events, monthly_reports, notifications.
+
+### 19. Economic Equilibrium & Anti-Exploit
+To check runaway exponential wealth scaling, the engine enforces: Escalating Asset Maintenance Degradation, Tightening Labor Market Wage Pressures, Diminishing Marginal Infrastructure Returns, Non-Linear Corporate Administrative Friction, and AI Competitor Bidding Resistance.
+
+### 20. Production Roadmap
+*   **Phase 0:** Economic Design Laboratory (Headless prototype).
+*   **Phase 1:** Playable Prototype (1 Country, 3 Cities, Basic Tick).
+*   **Phase 2:** Financial Simulation Expansion (Loans, Credit, CPI).
+*   **Phase 3:** Markets & Corporate Operations (CSX, Departments, AI).
+*   **Phase 4:** Global Map & Geographical Expansion.
+*   **Phase 5:** Advanced Intelligence & Multiplayer.
+
+</details>
+
+---
+
+## 🗄️ The "Respawn" Protocol
+*This repository is currently archived as a "Legacy Vault" by AION Studios.*
+
+Building a 1:1 macroeconomic simulation with 100 countries, 10 cities per country, and 30+ buildings per city is a massive undertaking for a solo developer. The mathematical combinations are in the millions, and LLMs (as of 2026) struggle with deterministic state management across a 16-stage tick engine.
+
+**The Vision:** 
+By 2028, equipped with a B.Sc. in Economics & Data Science, I will return to this repository, write the core backend engine in Python/C++, and bring this world to life.
+
+> *"We do not delete our visions. We scale them."* — **Abdushukur / AION Studios**
